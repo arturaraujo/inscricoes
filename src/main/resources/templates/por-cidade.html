@@ -58,13 +58,13 @@
                             <div class="list-group list-group-flush">
                                 <div th:each="inscricao : ${entry.value}" class="list-group-item inscricao-item"
                                      th:data-inscricao-id="${inscricao.id}"
-                                     th:classappend="|${inscricao.semAlmoco ? 'sem-almoco ' : ''}${(inscricao.pixVerificado == null or inscricao.pixVerificado.equals('Aguardando Contato')) ? 'pix-pendente' : ''}|">
+                                     th:classappend="|${(inscricao.pixVerificado == null or inscricao.pixVerificado.equals('Aguardando Contato')) ? 'pix-pendente' : ''}|">
                                     <div class="d-flex justify-content-between align-items-center">
                                         <div>
                                             <strong th:text="${inscricao.nomeCompleto}"></strong>
                                             <small class="text-muted d-block">
                                                 Paróquia: <span th:text="${inscricao.paroquia}"></span>
-                                                <span th:if="${inscricao.semAlmoco}" class="badge ms-2" style="background-color: rgba(25, 135, 84, 1)">Sem Almoço</span>
+                                                <span th:if="${inscricao.semAlmoco}" class="badge ms-2 sem-almoco">Sem Almoço</span>
                                                 <span th:if="${inscricao.pixVerificado == null or inscricao.pixVerificado.equals('Aguardando Contato')}" 
                                                       class="badge bg-danger ms-2">Pix Pendente</span>
                                             </small>
