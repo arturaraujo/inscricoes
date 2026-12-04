@@ -1,0 +1,40 @@
+   .sem-almoco {
+     background-color: #FEDA30 !important;
+     color: #5c4900 !important;
+   }
+
+   .btn-confirmar {
+     background-color: #198754;
+     color: white;
+     border: none;
+     padding: 0.25rem 0.5rem;
+     font-size: 0.875rem;
+   }
+
+   .btn-confirmar:hover {
+     background-color: #157347;
+   }
+
+   .btn-confirmar:disabled {
+     background-color: #6c757d;
+     cursor: not-allowed;
+   }
+
+   .accordion-button:not(.collapsed) .fa-chevron-right {
+     transform: rotate(90deg);
+     transition: transform 0.2s ease-in-out;
+   }
+
+   .fade-out {
+     opacity: 0;
+     transition: opacity 0.3s ease-out;
+   }
+
+   .oculto {
+     display: none !important;
+   }
+
+   .destaque-pesquisa {
+     background-color: #e8f4fd !important;
+     border-left: 4px solid #0d6efd !important;
+   }
